@@ -1,2 +1,135 @@
 # ss-holdings.github.io
 下田総合ホールディングス株式会社では、最新のお知らせをはじめ、会社概要や事業内容、運営体制、さまざまな取り組みや活動に関する情報を掲載しています。  下田総合ホールディングス株式会社の事業や活動について、ぜひご覧ください。
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSHC | 下田総合ホールディングス株式会社</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif; color: #333; line-height: 1.8; }
+    a { text-decoration: none; }
+
+    /* 上部ナビゲーション（黒帯） */
+    header {
+      background-color: #1c1908;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 24px;
+    }
+    .logo { font-size: 20px; font-weight: bold; letter-spacing: 1px; color: #fff; }
+    nav a {
+      color: #fff;
+      margin-left: 16px;
+      padding: 6px 12px;
+      font-size: 14px;
+      border-radius: 4px;
+    }
+    nav a.active {
+      background-color: #78650c;
+      color: #ffe866;
+      font-weight: bold;
+    }
+
+    /* メインバナー（ゴールド背景） */
+    .hero {
+      background-color: #6b5806;
+      color: #fff;
+      text-align: center;
+      padding: 90px 20px;
+    }
+    .hero h1 { font-size: 28px; margin-bottom: 12px; letter-spacing: 2px; }
+    .hero p { font-size: 15px; color: #f5d84c; font-weight: bold; }
+
+    /* メインコンテンツエリア */
+    .container { max-width: 860px; margin: 0 auto; padding: 50px 20px; }
+
+    /* 紹介文＋右側のリンク一覧 */
+    .intro-box {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid #333;
+    }
+    .intro-text { flex: 2; font-size: 15px; }
+    .intro-text p { margin-bottom: 16px; }
+    .page-links { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .page-links a { color: #2b6cb0; text-decoration: underline; font-size: 15px; }
+
+    /* 各セクション（SNS・新着情報・お知らせ） */
+    .section { padding: 40px 0; }
+    .section h2 { font-size: 20px; margin-bottom: 20px; }
+    .banner-placeholder {
+      width: 240px;
+      height: 240px;
+      background-color: #4a6b82;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+
+    /* スマホ表示用の調整 */
+    @media (max-width: 600px) {
+      .intro-box { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header>
+    <a href="#" class="logo">SSHC</a>
+    <nav>
+      <a href="#" class="active">ホーム</a>
+      <a href="#campaign">キャンペーン</a>
+      <a href="#company">会社情報</a>
+    </nav>
+  </header>
+
+  <!-- メインバナー -->
+  <section class="hero">
+    <h1>下田総合ホールディングス株式会社</h1>
+    <p>Shimoda Sogo Holdings Company, Ltd.－SSHC</p>
+  </section>
+
+  <!-- 本文エリア -->
+  <main class="container">
+    <div class="intro-box">
+      <div class="intro-text">
+        <p>下田総合ホールディングス株式会社では、最新のお知らせをはじめ、会社概要や事業内容、運営体制、さまざまな取り組みや活動に関する情報を掲載しています。</p>
+        <p>下田総合ホールディングス株式会社の事業や活動について、ぜひご覧ください。</p>
+      </div>
+      <div class="page-links">
+        <a href="#sns">SNS</a>
+        <a href="#news">新着情報</a>
+        <a href="#notice">お知らせ</a>
+      </div>
+    </div>
+
+    <section id="sns" class="section">
+      <h2>SNS</h2>
+      <!-- 画像を入れたい場合は下のdivを <img src="画像ファイル名.jpg" width="240"> に変えます -->
+      <div class="banner-placeholder">ここにSNSバナー画像を<br>配置できます</div>
+    </section>
+
+    <section id="news" class="section">
+      <h2>新着情報</h2>
+      <p>・2026年12月：公式サイトを公開しました。</p>
+    </section>
+
+    <section id="notice" class="section">
+      <h2>お知らせ</h2>
+      <p>現在、特別なお知らせはありません。</p>
+    </section>
+  </main>
+
+</body>
+</html>
